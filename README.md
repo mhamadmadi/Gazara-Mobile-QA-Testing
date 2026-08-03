@@ -15,13 +15,12 @@ Building requirement-to-test traceability
 Identifying and documenting requirements/design gaps through structured review
 
 # Project Files
-| File | Description |
-user-stories-acceptance-criteria.md	15 user stories with Given/When/Then acceptance criteria
-Test cases.xlsx	39 test cases exported directly from Zephyr Scale
-Zephyr - Jira (Execution Summary).pdf	Full test execution results and pass/blocked breakdown by story
-Zephyr - Jira (Traceability Report).pdf	Requirement-to-test-case traceability matrix with execution results
-Gazara Grocery Store (Mobile part 1).png
-Gazara Grocery Store (Mobile part 2).png
+1) user-stories-acceptance-criteria.md	15 user stories with Given/When/Then acceptance criteria
+2) Test cases.xlsx	39 test cases exported directly from Zephyr Scale
+3) Zephyr - Jira (Execution Summary).pdf	Full test execution results and pass/blocked breakdown by story
+4) Zephyr - Jira (Traceability Report).pdf	Requirement-to-test-case traceability matrix with execution results
+5) Gazara Grocery Store (Mobile part 1).png
+6) Gazara Grocery Store (Mobile part 2).png
 
 # Process
 1) Requirement analysis — reviewed Canva wireframes and documentation
